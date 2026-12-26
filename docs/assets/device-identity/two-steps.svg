@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="100%" role="img" aria-label="The two steps: key exchange moves first by firmware update, authentication moves later with a key provisioned in the factory" font-family="Inter, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13">
+  <rect x="0" y="0" width="900" height="400" fill="#0d1117"/>
+  <text x="307.5" y="34" fill="#f0f4f8" font-size="15" font-weight="600" text-anchor="middle">Shipped today</text>
+  <text x="542.5" y="34" fill="#f0f4f8" font-size="15" font-weight="600" text-anchor="middle">Step 1</text>
+  <text x="542.5" y="52" fill="#8b949e" font-size="12" text-anchor="middle">firmware update</text>
+  <text x="777.5" y="34" fill="#f0f4f8" font-size="15" font-weight="600" text-anchor="middle">Step 2</text>
+  <text x="777.5" y="52" fill="#8b949e" font-size="12" text-anchor="middle">when the cloud accepts it</text>
+  <text x="20" y="106" fill="#f0f4f8" font-size="14" font-weight="600">Record protection</text>
+  <text x="20" y="125" fill="#8b949e" font-size="12">in firmware</text>
+  <rect x="200" y="70" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="307.5" y="115" fill="#d6dde6" font-size="14" text-anchor="middle">AES-256-GCM</text>
+  <rect x="435" y="70" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="542.5" y="115" fill="#d6dde6" font-size="14" text-anchor="middle">AES-256-GCM</text>
+  <rect x="670" y="70" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="777.5" y="115" fill="#d6dde6" font-size="14" text-anchor="middle">AES-256-GCM</text>
+  <text x="20" y="206" fill="#f0f4f8" font-size="14" font-weight="600">Key exchange</text>
+  <text x="20" y="225" fill="#8b949e" font-size="12">in firmware</text>
+  <rect x="200" y="170" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="307.5" y="215" fill="#d6dde6" font-size="14" text-anchor="middle">ECDHE P-384</text>
+  <rect x="435" y="170" width="215" height="80" rx="8" fill="#161b22" stroke="#ff7a59" stroke-width="2"/>
+  <text x="542.5" y="206" fill="#d6dde6" font-size="14" text-anchor="middle">ECDHE + ML-KEM</text>
+  <text x="542.5" y="226" fill="#8b949e" font-size="12" text-anchor="middle">hybrid</text>
+  <rect x="670" y="170" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="777.5" y="206" fill="#d6dde6" font-size="14" text-anchor="middle">ECDHE + ML-KEM</text>
+  <text x="777.5" y="226" fill="#8b949e" font-size="12" text-anchor="middle">hybrid</text>
+  <text x="20" y="306" fill="#f0f4f8" font-size="14" font-weight="600">Authentication</text>
+  <text x="20" y="325" fill="#8b949e" font-size="12">key from the factory</text>
+  <rect x="200" y="270" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="307.5" y="306" fill="#d6dde6" font-size="14" text-anchor="middle">RSA-3072 or P-384</text>
+  <text x="307.5" y="326" fill="#8b949e" font-size="12" text-anchor="middle">certificate</text>
+  <rect x="435" y="270" width="215" height="80" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="542.5" y="306" fill="#d6dde6" font-size="14" text-anchor="middle">RSA-3072 or P-384</text>
+  <text x="542.5" y="326" fill="#8b949e" font-size="12" text-anchor="middle">certificate</text>
+  <rect x="670" y="270" width="215" height="80" rx="8" fill="#161b22" stroke="#ff7a59" stroke-width="2"/>
+  <text x="777.5" y="306" fill="#d6dde6" font-size="14" text-anchor="middle">ML-DSA</text>
+  <text x="777.5" y="326" fill="#8b949e" font-size="12" text-anchor="middle">second key, also from the factory</text>
+  <rect x="200" y="378" width="18" height="12" rx="3" fill="#161b22" stroke="#ff7a59" stroke-width="2"/>
+  <text x="228" y="389" fill="#d6dde6">what changes in that step</text>
+</svg>

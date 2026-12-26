@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Device identity for mutual TLS: a chip holding a key inside a shield" font-family="Inter, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="898" height="218" rx="10" fill="#0d1117" stroke="#2a313c" stroke-width="2"/>
+
+  <!-- shield -->
+  <path d="M 130 36 L 200 60 V 116 C 200 156 172 180 130 196 C 88 180 60 156 60 116 V 60 Z"
+        fill="#161b22" stroke="#ff7a59" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- chip -->
+  <rect x="100" y="80" width="60" height="60" rx="6" fill="#0d1117" stroke="#6cb6ff" stroke-width="2.5"/>
+  <g stroke="#6cb6ff" stroke-width="2.5" stroke-linecap="round">
+    <line x1="112" y1="72" x2="112" y2="80"/> <line x1="130" y1="72" x2="130" y2="80"/> <line x1="148" y1="72" x2="148" y2="80"/>
+    <line x1="112" y1="140" x2="112" y2="148"/> <line x1="130" y1="140" x2="130" y2="148"/> <line x1="148" y1="140" x2="148" y2="148"/>
+    <line x1="92" y1="92" x2="100" y2="92"/> <line x1="92" y1="110" x2="100" y2="110"/> <line x1="92" y1="128" x2="100" y2="128"/>
+    <line x1="160" y1="92" x2="168" y2="92"/> <line x1="160" y1="110" x2="168" y2="110"/> <line x1="160" y1="128" x2="168" y2="128"/>
+  </g>
+
+  <!-- key inside the chip -->
+  <circle cx="120" cy="110" r="8" fill="none" stroke="#ff7a59" stroke-width="3"/>
+  <g stroke="#ff7a59" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="110" x2="150" y2="110"/> <line x1="143" y1="110" x2="143" y2="118"/> <line x1="150" y1="110" x2="150" y2="116"/>
+  </g>
+
+  <!-- title -->
+  <text x="245" y="108" fill="#f0f4f8" font-size="38" font-weight="700">A device identity for mutual TLS</text>
+  <text x="247" y="146" fill="#8b949e" font-size="20">what to provision today, and what a quantum computer changes</text>
+</svg>

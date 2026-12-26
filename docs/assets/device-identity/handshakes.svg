@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="100%" role="img" aria-label="TLS 1.2 and TLS 1.3 handshakes with a client certificate, side by side" font-family="Inter, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6cb6ff"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ff7a59"/></marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="520" fill="#0d1117"/>
+  <rect x="15" y="15" width="430" height="440" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="230.0" y="42" fill="#f0f4f8" font-size="16" font-weight="600" text-anchor="middle">TLS 1.2</text>
+  <text x="230.0" y="61" fill="#8b949e" font-size="12" text-anchor="middle">two round trips before data</text>
+  <text x="60" y="88" fill="#f0f4f8" font-weight="600" text-anchor="middle">Device</text>
+  <text x="400" y="88" fill="#f0f4f8" font-weight="600" text-anchor="middle">Server</text>
+  <line x1="60" y1="96" x2="60" y2="440" stroke="#2a313c" stroke-width="2"/>
+  <line x1="400" y1="96" x2="400" y2="440" stroke="#2a313c" stroke-width="2"/>
+  <text x="230.0" y="121" fill="#d6dde6" text-anchor="middle">ClientHello: cipher suites</text>
+  <line x1="62" y1="130" x2="397" y2="130" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="230.0" y="157" fill="#d6dde6" text-anchor="middle">ServerHello: one cipher suite</text>
+  <text x="230.0" y="174" fill="#d6dde6" text-anchor="middle">Certificate, ServerKeyExchange</text>
+  <text x="230.0" y="191" fill="#d6dde6" text-anchor="middle">CertificateRequest</text>
+  <line x1="398" y1="200" x2="63" y2="200" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="230.0" y="227" fill="#d6dde6" text-anchor="middle" font-weight="600">Certificate (device identity)</text>
+  <text x="230.0" y="244" fill="#d6dde6" text-anchor="middle">ClientKeyExchange, CertificateVerify</text>
+  <line x1="62" y1="253" x2="397" y2="253" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="230.0" y="280" fill="#d6dde6" text-anchor="middle">Finished</text>
+  <line x1="62" y1="289" x2="397" y2="289" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="230.0" y="316" fill="#d6dde6" text-anchor="middle">Finished</text>
+  <line x1="398" y1="325" x2="63" y2="325" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="230.0" y="352" fill="#d6dde6" text-anchor="middle">Application data</text>
+  <line x1="62" y1="361" x2="397" y2="361" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="230.0" y="432" fill="#8b949e" font-size="12" text-anchor="middle">The device certificate crosses the network in the clear.</text>
+  <rect x="455" y="15" width="430" height="440" rx="8" fill="#161b22" stroke="#2a313c" stroke-width="2"/>
+  <text x="670.0" y="42" fill="#f0f4f8" font-size="16" font-weight="600" text-anchor="middle">TLS 1.3</text>
+  <text x="670.0" y="61" fill="#8b949e" font-size="12" text-anchor="middle">one round trip before data</text>
+  <text x="500" y="88" fill="#f0f4f8" font-weight="600" text-anchor="middle">Device</text>
+  <text x="840" y="88" fill="#f0f4f8" font-weight="600" text-anchor="middle">Server</text>
+  <line x1="500" y1="96" x2="500" y2="440" stroke="#2a313c" stroke-width="2"/>
+  <line x1="840" y1="96" x2="840" y2="440" stroke="#2a313c" stroke-width="2"/>
+  <text x="670.0" y="121" fill="#d6dde6" text-anchor="middle">ClientHello: cipher suites,</text>
+  <text x="670.0" y="138" fill="#d6dde6" text-anchor="middle">groups + key share, signature algorithms</text>
+  <line x1="502" y1="147" x2="837" y2="147" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="670.0" y="174" fill="#d6dde6" text-anchor="middle">ServerHello: cipher suite, key share</text>
+  <line x1="838" y1="183" x2="503" y2="183" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="670.0" y="210" fill="#d6dde6" text-anchor="middle">CertificateRequest, Certificate,</text>
+  <text x="670.0" y="227" fill="#d6dde6" text-anchor="middle">CertificateVerify, Finished</text>
+  <line x1="838" y1="236" x2="503" y2="236" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="670.0" y="263" fill="#d6dde6" text-anchor="middle" font-weight="600">Certificate (device identity)</text>
+  <text x="670.0" y="280" fill="#d6dde6" text-anchor="middle">CertificateVerify, Finished</text>
+  <line x1="502" y1="289" x2="837" y2="289" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="670.0" y="316" fill="#d6dde6" text-anchor="middle">Application data</text>
+  <line x1="502" y1="325" x2="837" y2="325" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="670.0" y="432" fill="#8b949e" font-size="12" text-anchor="middle">Everything after ServerHello is encrypted.</text>
+  <line x1="250" y1="488" x2="300" y2="488" stroke="#6cb6ff" stroke-width="2" marker-end="url(#a)"/>
+  <text x="310" y="492" fill="#d6dde6">sent in the clear</text>
+  <line x1="500" y1="488" x2="550" y2="488" stroke="#ff7a59" stroke-width="2" marker-end="url(#b)"/>
+  <text x="560" y="492" fill="#d6dde6">encrypted</text>
+</svg>
