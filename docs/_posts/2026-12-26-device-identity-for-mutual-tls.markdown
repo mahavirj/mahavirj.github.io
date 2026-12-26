@@ -445,6 +445,11 @@ The key could be replaced here only because it is in NVS. The example does it
 to show that the rest of the TLS setup is not affected. It is not advice to do
 this across a fleet.
 
+The logs above are from the emulator. The two NVS identities were also run on
+an ESP32-C3 board. There the RSA-3072 key took 39 seconds to generate, and a
+handshake took about 4 seconds with either identity. The Digital Signature
+peripheral identity was run in the emulator only.
+
 ### Two things the example ran into
 
 **A rejected certificate looks like a successful handshake.** In TLS 1.3 the
